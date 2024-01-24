@@ -13,7 +13,7 @@ Switch Silicon
   - BCM53128
   - BCM53125
   - BCM5328x
-  - BCM53101
+  - [[BCM53101]]
   - BCM53202
   - BCM53212
   - BCM53118
